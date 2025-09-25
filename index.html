@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal de Ajuda ENEM</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      color: #333;
+      line-height: 1.6;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0056b3 0%, #007bff 100%);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+      background: white;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      color: #0056b3;
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+      display: flex;
+      align-items: center;
+    }
+
+    h2 i {
+      margin-right: 0.5rem;
+      color: #28a745;
+    }
+
+    h3 {
+      color: #0056b3;
+      margin: 1rem 0 0.5rem;
+      font-size: 1.4rem;
+    }
+
+    ul, ol {
+      margin-left: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    ul li, ol li {
+      margin-bottom: 0.5rem;
+      position: relative;
+      padding-left: 0.5rem;
+    }
+
+    ul li::before {
+      content: "▶";
+      color: #28a745;
+      font-weight: bold;
+      position: absolute;
+      left: -1rem;
+    }
+
+    button {
+      background: linear-gradient(135deg, #0056b3 0%, #007bff 100%);
+      color: white;
+      border: none;
+      padding: 0.8rem 1.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #003d80 0%, #0056b3 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    #conquistas img {
+      margin: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      max-width: 100%;
+      height: auto;
+      transition: transform 0.3s ease;
+    }
+
+    #conquistas img:hover {
+      transform: scale(1.05);
+    }
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: #0056b3;
+    }
+
+    footer {
+      background: linear-gradient(135deg, #0056b3 0%, #003d80 100%);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+    }
+
+    footer .telefone,
+    footer .whatsapp {
+      font-size: 1.1rem;
+      margin-top: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    footer a {
+      color: #00ffcc;
+      font-weight: bold;
+      text-decoration: none;
+      margin-left: 0.5rem;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+      color: #1affb2;
+    }
+
+    footer i {
+      margin-right: 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      main {
+        padding: 0 0.5rem;
+      }
+      section {
+        padding: 1.5rem;
+      }
+      #conquistas img {
+        display: block;
+        margin: 1rem auto;
+        width: 100%;
+        max-width: 300px;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header {
+        padding: 2rem 1rem;
+      }
+      section {
+        margin-bottom: 1.5rem;
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>  
+  <header>
+    <h1><i class="fas fa-graduation-cap"></i> Portal de Ajuda para o ENEM</h1>
+    <p>Um guia completo para você se preparar melhor! <i class="fas fa-star"></i></p>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2><i class="fas fa-home"></i> Início</h2>
+      <p>Este site foi criado para ajudar estudantes que vão fazer o ENEM. Aqui você encontra materiais de estudo, dicas de planejamento, orientações para redação, questões, simulados.</p>
+    </section>
+
+    <section id="materiais">
+      <h2><i class="fas fa-book"></i> Materiais de Estudo</h2>
+      <ul>
+        <li><strong>Linguas:</strong> gramática, literatura, interpretação e idiomas.</li>
+        <li><strong>Ciências Humanas:</strong> história, geografia, filosofia e sociologia.</li>
+        <li><strong>Ciências da Natureza:</strong> química, física e biologia.</li>
+        <li><strong>Matemática:</strong> álgebra, funções, geometria, estatística.</li>
+      </ul>
+    </section>
+
+    <section id="questoes">
+      <h2><i class="fas fa-question-circle"></i> Questões e Simulados</h2>
+      <p>Resolver provas anteriores e simulados é uma das melhores formas de se preparar para o ENEM...</p>
+      <h3>O que estudar:</h3>
+      <ul>
+        <li><strong>Provas anteriores do ENEM:</strong> baixe e resolva para se acostumar com o formato.</li>
+        <li><strong>Simulados online gratuitos:</strong> plataformas oferecem simulados cronometrados.</li>
+        <li><strong>Listas de questões comentadas:</strong> aprenda com explicações detalhadas.</li>
+      </ul>
+      <h3>Dicas de uso:</h3>
+      <ol>
+        <li>Resolva pelo menos uma prova completa por mês.</li>
+        <li>Marque o tempo para simular o dia da prova.</li>
+        <li>Revise os erros e anote os assuntos que precisa reforçar.</li>
+      </ol>
+      <p>
+        <a href="https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos" target="_blank">
+          <button>Provas Anteriores <i class="fas fa-download"></i></button>
+        </a>
+      </p>
+    </section>
+
+    <section id="planejamento">
+      <h2><i class="fas fa-calendar-alt"></i> Planejamento de Estudos</h2>
+      <ol>
+        <li>Faça uma prova antiga e descubra seus pontos fracos.</li>
+        <li>Monte um cronograma equilibrado (misture áreas diferentes).</li>
+        <li>Estude um pouco todo dia ao invés de acumular para o fim de semana.</li>
+        <li>Inclua revisões semanais e mensais.</li>
+      </ol>
+    </section>
+
+    <section id="redacao">
+      <h2><i class="fas fa-edit"></i> Dicas para Redação</h2>
+      <p>A redação do ENEM é dissertativo-argumentativa e deve conter:</p>
+      <ul>
+        <li>Introdução: apresentação do tema e da tese.</li>
+        <li>Desenvolvimento: argumentos com exemplos ou dados.</li>
+        <li>Conclusão: retomada da tese + proposta de intervenção.</li>
+      </ul>
+    </section>
+
+    <!-- NOVO TÓPICO -->
+    <section id="saude-mental">
+      <h2><i class="fas fa-heartbeat"></i> Saúde Mental no ENEM</h2>
+      <p>Manter a mente equilibrada é tão importante quanto estudar o conteúdo. Durante a preparação para o ENEM, cuide também da sua saúde mental.</p>
+      <h3>Dicas práticas:</h3>
+      <ul>
+        <li>Respeite suas horas de sono (7 a 8h por noite).</li>
+        <li>Faça pausas curtas durante o estudo para descansar a mente.</li>
+        <li>Pratique exercícios físicos leves, como caminhada ou alongamento.</li>
+        <li>Alimente-se de forma saudável para manter a energia.</li>
+      </ul>
+      <h3>No dia da prova:</h3>
+      <ol>
+        <li>Respire fundo antes de começar a responder.</li>
+        <li>Se bater ansiedade, feche os olhos por 30 segundos e retome com calma.</li>
+        <li>Não se compare com os outros — cada um tem seu ritmo.</li>
+      </ol>
+      <p><em>Lembre-se:</em> estudar é essencial, mas cuidar do corpo e da mente também faz parte da sua aprovação! <i class="fas fa-smile" style="color:#28a745;"></i></p>
+    </section>
+
+    <section id="links">
+      <h2><i class="fas fa-link"></i> Links Úteis para estudo</h2>
+      <ul>
+        <li><a href="https://www.gov.br/inep" target="_blank"><i class="fas fa-external-link-alt"></i> Site oficial do ENEM (INEP)</a></li>
+        <li><a href="https://www.mesalva.com" target="_blank"><i class="fas fa-external-link-alt"></i> Me Salva!</a></li>
+        <li><a href="https://www.stoodi.com.br" target="_blank"><i class="fas fa-external-link-alt"></i> Stoodi</a></li>
+        <li><a href="https://descomplica.com.br" target="_blank"><i class="fas fa-external-link-alt"></i> Descomplica</a></li>
+        <li><a href="https://pt.khanacademy.org" target="_blank"><i class="fas fa-external-link-alt"></i> Khan Academy</a></li>
+        <li><a href="https://www.estuda.com" target="_blank"><i class="fas fa-external-link-alt"></i> Estuda.com</a></li>
+      </ul>
+    </section>
+
+    <section id="conquistas">
+      <h2><i class="fas fa-trophy"></i> Se liga só quem conseguiu ingressar na faculdade com a gente!</h2>
+      <img src="Img/ex1.jpg" alt="Maria Silva aprovada em Medicina na USP" width="200">
+      <img src="Img/ex2.jpg" alt="João Pedro conseguiu bolsa integral no Prouni" width="200">
+      <img src="Img/ex3.jpg" alt="Gabriel Kenji aprovado em Engenharia na UFRJ" width="200">
+      <img src="Img/ex4.jpg" alt="Conrado aprovado após dedicação" width="200">
+      <p>Nosso portal ajudou muitos estudantes a se prepararem para o ENEM e conquistarem vagas em universidades públicas e privadas.</p>
+      <ul>
+        <li><i class="fas fa-medal"></i> José Fernandes – entrou em Medicina na USP</li>
+        <li><i class="fas fa-medal"></i> Gabriela – conseguiu bolsa integral pelo Prouni</li>
+        <li><i class="fas fa-medal"></i> Breno Carmo – aprovado em Engenharia na UFRJ</li>
+        <li><i class="fas fa-medal"></i> Rafael – exemplo de quem estudou com foco e conseguiu a aprovação</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Portal de Ajuda ENEM - Desenvolvido por Conrado Alves</p>
+    <p class="telefone">
+      <i class="fas fa-phone"></i> Contato: <a href="tel:+5517999796017">(17) 99979-6017</a>
+    </p>
+    <p class="whatsapp">
+      <i class="fab fa-whatsapp"></i> WhatsApp: <a href="https://wa.me/5517992091200" target="_blank">(17) 99209-1200</a>
+    </p>
+  </footer>
+</body>
+</html>
